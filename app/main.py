@@ -1,13 +1,10 @@
 import tkinter as tk
-from ui import ColorApp
+from controller import AppController
 
-class ColorLauncher:
-  def __init__(self):
-    self.root = tk.Tk()
-    self.app = ColorApp(self.root)
-
-  def run(self):
-    self.root.mainloop()
+def main():
+  root = tk.Tk()
+  AppController(root)
+  root.mainloop()
 
 if __name__ == "__main__":
-  ColorLauncher().run()
+  main()

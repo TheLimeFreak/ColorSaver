@@ -1,0 +1,14 @@
+# Cache
+__pycache__/
+
+
+# Virtual enviroments
+.venv
+
+# Enviroment variables and secrets
+
+# IDE
+.vscode/
+
+# Storage files
+data/
